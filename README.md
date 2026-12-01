@@ -1,5 +1,6 @@
 This repository benchmarks **Rust** vs **C** cryptography implementations on ARMv8-A, comparing scalar and NEON-intrinsics variants for SHA-256 and AES-128.
 
+### Findings
 - Rust beats C in scalar compute for AES-128 ( with 12% higher throughput ), whereas C is marginally (3%) faster on SHA-256 scalar. 
 I reckon with enough sweat ( or AI Credits these days ) one could optimize C code to match Rust for AES-128. 
 
